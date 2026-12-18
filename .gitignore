@@ -1,0 +1,14 @@
+# Visual Studio files
+.vs/
+.vscode/
+
+# Visual Studio indexing files
+*.vsidx
+
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
