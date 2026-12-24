@@ -1,1 +1,9 @@
-<Solution />
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="HR-MS.Application/HR-MS.Application.csproj" />
+  <Project Path="HR-MS.Domain/HR-MS.Domain.csproj" />
+  <Project Path="HR-MS.Infrastructure/HR-MS.Infrastructure.csproj" />
+  <Project Path="HR-MS.WebApi/HR-MS.WebApi.csproj" />
+</Solution>

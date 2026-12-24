@@ -7,4 +7,46 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\HR-MS.Domain\HR-MS.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Features\Attendance\Commands\" />
+    <Folder Include="Features\Attendance\DTOs\" />
+    <Folder Include="Features\Attendance\Handler\" />
+    <Folder Include="Features\Attendance\Queries\" />
+    <Folder Include="Features\Authentication\Commands\" />
+    <Folder Include="Features\Authentication\Validators\" />
+    <Folder Include="Features\Authentication\Queries\" />
+    <Folder Include="Features\Department\Commands\" />
+    <Folder Include="Features\Department\DTOs\" />
+    <Folder Include="Features\Department\Handler\" />
+    <Folder Include="Features\Department\Queries\" />
+    <Folder Include="Features\Employees\Commands\CreateEmployee\" />
+    <Folder Include="Features\Employees\Commands\DeActivateEmployee\" />
+    <Folder Include="Features\Employees\Commands\AssignReportingManager\" />
+    <Folder Include="Features\Employees\Commands\UpdateEmployee\" />
+    <Folder Include="Features\Employees\Handler\" />
+    <Folder Include="Features\Employees\Queries\GetAllEmployee\" />
+    <Folder Include="Features\Employees\Queries\GetEmployeeById\" />
+    <Folder Include="Features\Employees\Queries\AddMyProfile\" />
+    <Folder Include="Features\Employees\Validator\" />
+    <Folder Include="Features\LeaveRequest\Commands\" />
+    <Folder Include="Features\LeaveRequest\Handler\" />
+    <Folder Include="Features\LeaveRequest\DTOs\" />
+    <Folder Include="Features\LeaveRequest\Queries\" />
+    <Folder Include="Features\PayRoll\Commands\" />
+    <Folder Include="Features\PayRoll\DTOs\" />
+    <Folder Include="Features\PayRoll\Handler\" />
+    <Folder Include="Features\PayRoll\Queries\" />
+    <Folder Include="Features\Reports\Commands\" />
+    <Folder Include="Features\Reports\Handler\" />
+    <Folder Include="Features\Reports\DTOs\" />
+    <Folder Include="Features\Reports\Queries\" />
+    <Folder Include="IRepositories\" />
+    <Folder Include="Services\" />
+    <Folder Include="Shared\Exceptions\" />
+  </ItemGroup>
+
 </Project>
