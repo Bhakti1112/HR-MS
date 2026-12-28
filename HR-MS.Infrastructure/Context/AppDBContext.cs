@@ -1,18 +1,26 @@
-﻿using System;
+﻿using HR_MS.Domain.Entities;
+using HR_MS.Infrastructure.Configuration;
+using Microsoft.EntityFrameworkCore;
+using System;
 using System.Collections.Generic;
 using System.Text;
-using Microsoft.EntityFrameworkCore;
 
 namespace HR_MS.Infrastructure.Context
 {
-    internal class AppDBContext : DbContext
+    public class AppDBContext : DbContext
     {
         public AppDBContext(DbContextOptions<AppDBContext> options) : base(options)
         {
         }
-        //public DbSet<EmployeeDetailsDto> EmployeeDetails { get; set; }
-        //public DbSet<Department> Departments { get; set; }
-        //public DbSet<Designation> Designations { get; set; }
+        public DbSet<Department> Departments => Set<Department>();
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            base.OnModelCreating(modelBuilder);
+
+            modelBuilder.ApplyConfiguration(new DepartmentConfiguration());
+
+        }
 
     }
 }

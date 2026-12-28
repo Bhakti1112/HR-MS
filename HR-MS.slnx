@@ -5,5 +5,6 @@
   <Project Path="HR-MS.Application/HR-MS.Application.csproj" />
   <Project Path="HR-MS.Domain/HR-MS.Domain.csproj" />
   <Project Path="HR-MS.Infrastructure/HR-MS.Infrastructure.csproj" />
+  <Project Path="HR-MS.Test/HR-MS.Test.csproj" Id="a6cf43f5-adb9-4e3b-bdfb-882037df18cd" />
   <Project Path="HR-MS.WebApi/HR-MS.WebApi.csproj" />
 </Solution>

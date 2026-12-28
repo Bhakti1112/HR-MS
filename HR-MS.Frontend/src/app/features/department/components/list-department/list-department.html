@@ -1,0 +1,88 @@
+
+<div class="department-container">
+
+  <div class="page-header">
+    <div>
+      <h2>Department Management</h2>
+      <p>Manage your organization's departments</p>
+    </div>
+
+    <button class="primary-btn" (click)="createDepartment()">
+      + Add Department
+    </button>
+  </div>
+
+  <div class="toolbar">
+    <input
+      type="text"
+      placeholder="Search by department name or code..."
+      [(ngModel)]="searchText"
+      (input)="searchDepartments()"
+    />
+  </div>
+
+  @if (isLoading) {
+    <p class="message">Loading departments...</p>
+  }
+
+  @if (errorMessage) {
+    <p class="error-message">{{ errorMessage }}</p>
+  }
+
+  @if (!isLoading && !errorMessage) {
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Department Name</th>
+            <th>Code</th>
+            <th>Description</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for (department of filteredDepartments; track department.id) {
+            <tr>
+              <td>{{ department.id }}</td>
+              <td>{{ department.name }}</td>
+              <td>{{ department.code }}</td>
+              <td>{{ department.description || '-' }}</td>
+
+              <td>
+                <span [class.active]="department.isActive"
+                      [class.inactive]="!department.isActive">
+                  {{ department.isActive ? 'Active' : 'Inactive' }}
+                </span>
+              </td>
+
+              <td>
+                <button class="edit-btn"
+                        (click)="editDepartment(department.id)">
+                  Edit
+                </button>
+
+                @if (department.isActive) {
+                  <button class="delete-btn"
+                          (click)="deactivateDepartment(department.id)">
+                    Deactivate
+                  </button>
+                }
+              </td>
+            </tr>
+          } @empty {
+            <tr>
+              <td colspan="6" class="empty-message">
+                No departments found.
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+
+</div>

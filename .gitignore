@@ -12,3 +12,7 @@ obj/
 # User-specific files
 *.user
 *.suo
+
+# Local settings containing secrets
+appsettings.Development.json
+appsettings.*.local.json
